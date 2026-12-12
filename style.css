@@ -1,0 +1,167 @@
+/* Налаштовуємо всю сторінку та всі елементи */
+* {
+    box-sizing: border-box; /* Враховуємо відступи та рамки всередині розмірів елементів */
+    margin: 0; /* Прибираємо зовнішні відступи браузера */
+    padding: 0; /* Прибираємо внутрішні відступи браузера */
+}
+
+
+/* Стилі для основної частини сторінки */
+body {
+    font-family: Arial, sans-serif; /* Встановлюємо шрифт для всього сайту */
+    background: #36b6ec; /* Задаємо світло-рожевий колір фону сторінки */
+    color: #49334b; /* Встановлюємо основний колір тексту */
+}
+
+
+/* Верхня частина сайту з назвою та описом */
+.header {
+    text-align: center; /* Розміщуємо текст по центру */
+    padding: 45px 20px; /* Додаємо відступи зверху, знизу та з боків */
+    background: linear-gradient(135deg, #9d10af, #b4a0d4); /* Створюємо градієнтний фон із двох кольорів */
+}
+
+
+/* Заголовок у верхній частині сайту */
+.header h1 {
+    font-size: 36px; /* Встановлюємо розмір заголовка */
+    margin-bottom: 12px; /* Додаємо відступ під заголовком */
+}
+
+
+/* Опис під головним заголовком */
+.header p {
+    font-size: 18px; /* Встановлюємо розмір тексту опису */
+}
+
+
+
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #e5cafa;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+
+.search-box button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 12px;
+    background: #a45ac7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.search-box button:hover {
+    background: #8544a6; /* Робимо фон кнопки темнішим */
+}
+
+
+/* Сітка, у якій розташовуються картки знайдених квітів */
+.flowers-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+
+
+
+.flower-card {
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(80, 40, 80, 0.1);
+    text-align: center;
+}
+/* Фотографія квітки всередині картки */
+.flower-card img {
+    width: 100%; /* Розтягуємо фотографію на всю ширину картки */
+    height: 190px; /* Встановлюємо висоту фотографії */
+    object-fit: cover; /* Заповнюємо весь простір фотографією, зберігаючи її пропорції */
+    border-radius: 12px; /* Заокруглюємо кути фотографії */
+}
+
+
+/* Назва квітки в картці */
+.flower-card h3 {
+    margin: 12px 0 6px; /* Додаємо відступи зверху та знизу від назви */
+}
+
+
+/* Наукова назва квітки */
+.flower-card p {
+    color: #806d82; /* Встановлюємо приглушений фіолетовий колір тексту */
+    font-style: italic; /* Робимо текст курсивом */
+    margin-bottom: 12px; /* Додаємо відступ під науковою назвою */
+}
+
+
+
+
+
+
+/* Кнопка для відкриття детальної інформації про квітку */
+.flower-card button {
+    padding: 10px 16px; /* Додаємо внутрішні відступи кнопки */
+    border: none; /* Прибираємо рамку кнопки */
+    border-radius: 8px; /* Заокруглюємо кути кнопки */
+    background: #a45ac7; /* Задаємо фіолетовий фон */
+    color: white; /* Робимо текст білим */
+    cursor: pointer; /* Показуємо курсор у вигляді руки */
+}
+
+
+/* Блок, у якому відображається детальна інформація про вибрану квітку */
+.details {
+    background: white; /* Встановлюємо білий фон блоку */
+    padding: 25px; /* Додаємо внутрішні відступи */
+    margin-top: 30px; /* Додаємо відступ зверху */
+    border-radius: 16px; /* Заокруглюємо кути блоку */
+    box-shadow: 0 4px 12px rgba(80, 40, 80, 0.1); /* Додаємо легку тінь */
+    line-height: 1.7; /* Збільшуємо відстань між рядками тексту для зручного читання */
+}
+
+
+/* Клас для приховування елементів, які поки не потрібно показувати */
+.hidden {
+    display: none; /* Повністю приховуємо елемент зі сторінки */
+}
+
+#clearButton {
+    background: #79ddf7;
+    color: #806d82;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 12px
+    font-size: 16px;
+    cursor : pointer;
+
+}
+
+#clearButton:hover {
+    background: #d1b3d9;
+    color: #49334b;
+}
+
+

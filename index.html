@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Енциклопедія квітів</title>
+
+
+    <!-- Підключаємо файл зі стилями -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header class="header">
+        <h1>🌸 Енциклопедія квітів</h1>
+        <p>Знайди улюблену квітку та дізнайся про неї більше!</p>
+    </header>
+
+
+    <main class="container">
+
+
+        <!-- Поле, у яке користувач вводить назву квітки -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Наприклад, троянда або тюльпан..."
+            >
+
+
+            <button id="searchButton">Знайти 🔍</button>
+            <button id="clearButton">Очистити</button>
+        </div>
+
+
+        <!-- Тут JavaScript показуватиме повідомлення -->
+        <p id="message"></p>
+
+
+        <!-- Тут з'являтимуться картки знайдених квітів -->
+        <div id="flowersContainer" class="flowers-container"></div>
+
+
+        <!-- Тут показуватиметься детальна інформація про квітку -->
+        <section id="flowerDetails" class="details hidden"></section>
+
+
+    </main>
+
+
+    <!-- Підключаємо JavaScript -->
+    <script src="script.js"></script>
+
+
+</body>
+</html>
+
